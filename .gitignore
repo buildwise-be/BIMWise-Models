@@ -1,0 +1,27 @@
+# BIM models are private by default. Only architecture/structure models are publishable.
+*.[iI][fF][cC]
+*.[rR][vV][tT]
+*.[rR][fF][aA]
+!**/Architecture-Structure/**/*.[iI][fF][cC]
+!**/Architecture-Structure/**/*.[rR][vV][tT]
+!**/Architecture-Structure/**/*.[rR][fF][aA]
+
+# Private technical models and documents, including misplaced copies or archives.
+**/Technical-Systems/
+**/TS/
+*_[Mm][Ee][Pp]_*
+*_[Tt][Ss]_*
+
+# Revit backups and working files, including those in public model folders.
+*.[0-9][0-9][0-9][0-9].[rR][vV][tT]
+*.[0-9][0-9][0-9][0-9].[rR][fF][aA]
+*_backup/
+*.slog
+*.dwl
+*.dwl2
+*.tmp
+
+# Operating system metadata.
+Thumbs.db
+Desktop.ini
+.DS_Store
