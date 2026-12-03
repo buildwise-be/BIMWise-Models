@@ -63,6 +63,8 @@ Consult the README in the relevant model folder for the scope of the published m
 
 These models are reference and test materials. They do not represent a real construction project and must not be treated as contractual documents or used as the sole basis for design, regulatory, cost or construction decisions. Users remain responsible for verifying the models and their suitability for each intended use.
 
+**Use of AI.** Claude, Anthropic's AI assistant, appears among the contributors because it helped prepare the supporting material: documentation, user guides and the preview video. It was not used for modelling: the geometry and information of the models were produced by BIM professionals. All AI-assisted content was reviewed and approved by Buildwise.
+
 ## Contact
 
 Questions and feedback can be sent to [digitalconstruction@buildwise.be](mailto:digitalconstruction@buildwise.be).
