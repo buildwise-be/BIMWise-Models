@@ -31,6 +31,14 @@ Phase 4 technical systems models remain private while undergoing a closed review
 
 See the [Campus README](Campus/README.md) for the detailed model description, file structure, modelling principles, model status and feedback process.
 
+## Viewing the models
+
+To open an IFC model without installing any software, follow the step-by-step guide to IFClite, a free online IFC viewer: find the file, download it, open it, navigate in the model and read the properties of an element.
+
+- [English](guides/ifc-viewer/ifc-viewer-guide-EN.md) ([PDF](guides/ifc-viewer/ifc-viewer-guide-EN.pdf))
+- [Français](guides/ifc-viewer/ifc-viewer-guide-FR.md) ([PDF](guides/ifc-viewer/ifc-viewer-guide-FR.pdf))
+- [Nederlands](guides/ifc-viewer/ifc-viewer-guide-NL.md) ([PDF](guides/ifc-viewer/ifc-viewer-guide-NL.pdf))
+
 ## Authors and project ownership
 
 The BIMWise Models project and its reference models are developed and maintained by **Buildwise**.

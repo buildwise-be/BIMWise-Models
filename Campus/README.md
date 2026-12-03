@@ -93,6 +93,8 @@ To download the complete repository without using Git:
 
 To download a single model, open the required project-phase folder, select the model file on GitHub, and choose **Download raw file**. Large BIM files cannot always be previewed in the browser, but they can still be downloaded using this option.
 
+To view a downloaded IFC model without installing any software, see the guide [Open a BIMWise Models file in a free online IFC viewer](../guides/ifc-viewer/ifc-viewer-guide-EN.md), also available in [French](../guides/ifc-viewer/ifc-viewer-guide-FR.md) and [Dutch](../guides/ifc-viewer/ifc-viewer-guide-NL.md).
+
 Users familiar with Git can clone the complete repository instead:
 
 ```bash
